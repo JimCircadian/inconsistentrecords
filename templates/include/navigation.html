@@ -36,6 +36,8 @@
             var url = window.location.host;
             if (url.startsWith("blog")) {
               url = url.replace("blog", "api");
+			} else if (url.startsWith("www")) {
+			  url = url.replace("www", "api");
             } else {
               url = "api." + url;
             }
